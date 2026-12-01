@@ -1,0 +1,4 @@
+interface:
+  display_name: "千张智能体接入"
+  short_description: "注册登录并配置千张 MCP 与调用技能"
+  default_prompt: "使用千张接入技能配置我的 MCP 和后续调用技能。"
